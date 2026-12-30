@@ -4,6 +4,8 @@ AspectRatioControllerTest/[Oo]bj/
 AspectRatioControllerTest/[Bb]uild/
 AspectRatioControllerTest/[Bb]uilds/
 AspectRatioControllerTest/[Bb]in/
+AspectRatioControllerTest/[Ll]ogs/
+AspectRatioControllerTest/[Uu]ser[Ss]ettings/
 AspectRatioControllerTest/Assets/AssetStoreTools*
 
 # Visual Studio cache directory
@@ -35,3 +37,6 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+# macOS
+.DS_Store
